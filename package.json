@@ -1,0 +1,11 @@
+{
+  "name": "mediflow-ai",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "seed": "cd backend && .venv/bin/python seed.py",
+    "test": "cd backend && .venv/bin/python -m pytest -v",
+    "build": "cd frontend && npm run build",
+    "demo": "node scripts/run-demo.mjs"
+  }
+}

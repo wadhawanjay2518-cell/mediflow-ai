@@ -1,0 +1,11 @@
+backend/.venv/
+backend/.pytest_cache/
+backend/**/__pycache__/
+backend/data/
+frontend/node_modules/
+frontend/dist/
+.vercel/
+*.pyc
+*.tsbuildinfo
+.DS_Store
+.vercel
